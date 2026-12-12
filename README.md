@@ -3,7 +3,7 @@
 **Full-Stack Developer • AI/ML • 2026 Graduate**  
 Mysore, India
 
-I build things that actually work — from autonomous robots navigating warehouses to constraint solvers scheduling entire college timetables. Final year Information Science Engineering student at Maharaja Institute of Technology, graduating May 2026.
+I build things that actually work — from autonomous robots navigating warehouses to constraint solvers scheduling entire college timetables. Working towards developing reliable ,scalable ,sustainable technologies.
 
 ---
 
