@@ -3,7 +3,7 @@
 **Full-Stack Developer • AI/ML • 2026 Graduate**  
 Mysore, India
 
-I build things that actually work — from autonomous robots navigating warehouses to constraint solvers scheduling entire college timetables. Working towards developing reliable ,scalable ,sustainable technologies.
+building software and technology that fits the criteria of the era from autonomous robots navigating warehouses to constraint solvers scheduling entire college timetables. Working towards developing reliable ,scalable ,sustainable technologies.
 
 ---
 
