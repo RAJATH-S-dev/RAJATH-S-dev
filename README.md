@@ -7,12 +7,12 @@ I build things that actually work — from autonomous robots navigating warehous
 
 ---
 
-## 🚀 Featured Projects
+## Projects
 
 ### [Automated Guided Vehicle](https://github.com/RAJATH-S-dev/Industrial_Automated_Line_Follower)
 > IoT • ESP32 • Machine Learning • Real-time Systems
 
-Contributed to an autonomous AGV capable of carrying 15 kg payloads. Implemented a Dijkstra-based routing algorithm with encoder feedback achieving **95% pathing accuracy**, and worked on ESP-NOW peer-to-peer mesh communication for decentralised multi-AGV coordination.
+Contributed to an autonomous AGV capable of carrying 15 kg payloads. Implemented Dijkstra-based routing algorithm with encoder feedback achieving **95% pathing accuracy**, and worked on ESP-32 peer-to-peer mesh communication for decentralised multi-AGV coordination(only simulation of decentralization).
 
 ---
 
@@ -39,7 +39,7 @@ Chrome extension that auto-scrolls a YouTube playlist, extracts all video links 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -78,7 +78,7 @@ Chrome extension that auto-scrolls a YouTube playlist, extracts all video links 
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=RAJATH-S-dev&show_icons=true&theme=dark&hide_border=true" height="150"/>
@@ -87,11 +87,10 @@ Chrome extension that auto-scrolls a YouTube playlist, extracts all video links 
 
 ---
 
-## 🏆 Highlights
+## Highlights
 
-- 🎯 **Technical Lead** — Hackfinity hackathon, 200+ participants
-- 🎨 **Innovata** — Graphic design lead for inter-college project expo
-- 📚 CGPA: **8.9** — Maharaja Institute of Technology, Mysore
+- **Technical Lead** — Hackfinity hackathon, 200+ participants
+- **Innovata** — Graphic design lead for inter-college project expo
 
 ---
 
