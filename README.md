@@ -25,14 +25,14 @@ Hosted On onrender
 
 ---
 
-### [Infosphere Club Hub](https://github.com/YOUR-USERNAME/infosphere-club-hub)
+### [Infosphere Club Hub](https://github.com/RAJATH-S-dev/infosphere-club-hub)
 > React • Tailwind CSS • Google Sheets • Serverless
 
 Dynamic single-page app for the Infosphere club. Built a zero-backend CMS by parsing live CSV data from Google Sheets to render events and team profiles in real time.
 
 ---
 
-### [YouTube Playlist Link Extractor](https://github.com/YOUR-USERNAME/youtube-playlist-extractor)
+### [YouTube Playlist Link Extractor](https://github.com/RAJATH-S-dev/youtube-playlist-extractor)
 > Chrome Extension • JavaScript • Manifest V3
 
 Chrome extension that auto-scrolls a YouTube playlist, extracts all video links in order, and copies them to clipboard — built for feeding entire course playlists into tools like Google NotebookLM.
